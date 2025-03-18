@@ -1,11 +1,5 @@
 # Projet de fin de BUT 3 : Jeux avec CPAM
 
-## Sommaire
-
-# Projet de fin de BUT 3 : Jeux avec CPAM
-
-# Projet de fin de BUT 3 : Jeux avec CPAM
-
 ![Symfony](https://img.shields.io/badge/Symfony-API-000000?logo=symfony&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-Client-4FC08D?logo=vue.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/DB-PostgreSQL-336791?logo=postgresql&logoColor=white)
@@ -13,7 +7,7 @@
 ![Made by Code & Inné Team](https://img.shields.io/badge/Made%20with-%F0%9F%92%9C%20by%20Code%20&%20Inné-blueviolet)
 ![Work in Progress](https://img.shields.io/badge/status-%F0%9F%9A%A7%20WIP-orange)
 
-
+## Sommaire
 
 1. [Contexte](#contexte)
 2. [Fonctionnalités](#fonctionnalités)
